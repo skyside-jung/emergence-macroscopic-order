@@ -1,0 +1,6 @@
+# Linux test environment, Python 3.13.5; use requirements.txt for ordinary install.
+numpy==2.3.5
+scipy==1.17.0
+pandas==2.2.3
+numba==0.65.1
+scikit-learn==1.8.0

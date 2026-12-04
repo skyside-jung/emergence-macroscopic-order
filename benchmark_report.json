@@ -1,0 +1,61 @@
+{
+  "threads": 4,
+  "cpu_count": 22,
+  "benchmarks": [
+    {
+      "L": 16,
+      "seconds": 0.002096199954394251,
+      "spin_updates_per_second": 250113544.22603545
+    },
+    {
+      "L": 64,
+      "seconds": 0.01221730001270771,
+      "spin_updates_per_second": 686617173.2931718
+    },
+    {
+      "L": 128,
+      "seconds": 0.057282400026451796,
+      "spin_updates_per_second": 585772104.2502632
+    }
+  ],
+  "profiles": {
+    "core": {
+      "updates": {
+        "V2": 26986151936,
+        "V3_V5": 263209353216,
+        "V4": 45449478144,
+        "oracle": 8724152320,
+        "V4_transfer": 16908288000
+      },
+      "packed_snapshot_bytes_uncompressed": {
+        "V2": 65121280,
+        "V3_V5": 605028352,
+        "V4": 375521280
+      },
+      "base_cells": 75,
+      "learning_cells": 96,
+      "coding_cells": 60,
+      "rough_simulation_hours_only": 0.40123712693719427,
+      "packed_GiB_base_only": 0.9738569259643555
+    },
+    "full": {
+      "updates": {
+        "V2": 782497742848,
+        "V3_V5": 12353072529408,
+        "V4": 45449478144,
+        "oracle": 35567697920,
+        "V4_transfer": 16908288000
+      },
+      "packed_snapshot_bytes_uncompressed": {
+        "V2": 177044480,
+        "V3_V5": 3312975872,
+        "V4": 375521280
+      },
+      "base_cells": 85,
+      "learning_cells": 128,
+      "coding_cells": 60,
+      "rough_simulation_hours_only": 14.697209018575085,
+      "packed_GiB_base_only": 3.6000661849975586
+    }
+  }
+}

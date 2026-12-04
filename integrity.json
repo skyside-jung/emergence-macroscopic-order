@@ -1,0 +1,26 @@
+[
+  {
+    "archive": "core_summary.zip",
+    "manifest_entries": 15639,
+    "exported_entries": 1614,
+    "verified": 1612,
+    "mismatches": [],
+    "unlisted": [
+      "manifest.json",
+      "export_info.json"
+    ],
+    "completed_cells": 399
+  },
+  {
+    "archive": "full_summary.zip",
+    "manifest_entries": 17039,
+    "exported_entries": 1868,
+    "verified": 1866,
+    "mismatches": [],
+    "unlisted": [
+      "manifest.json",
+      "export_info.json"
+    ],
+    "completed_cells": 441
+  }
+]
