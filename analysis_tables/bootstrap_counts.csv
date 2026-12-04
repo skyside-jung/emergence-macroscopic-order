@@ -1,0 +1,13 @@
+threshold,K,n,complete,ordered
+lenient,0.3,1600,0,0
+lenient,0.44,1600,1600,1517
+lenient,0.5,1600,1600,1518
+lenient,0.6,1600,1600,1499
+primary,0.3,1600,0,0
+primary,0.44,1600,1599,1599
+primary,0.5,1600,1600,1600
+primary,0.6,1600,1600,1591
+strict,0.3,1600,0,0
+strict,0.44,1600,1081,1081
+strict,0.5,1600,1600,1600
+strict,0.6,1600,1600,1600

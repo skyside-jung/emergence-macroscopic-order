@@ -1,0 +1,16 @@
+initial,K,model,median,min,max
+independent,0.3,discover_uniform_d1,0.490234375,0.43359375,0.5703125
+independent,0.3,persist_d1,0.11328125,0.07421875,0.1640625
+independent,0.3,uniform_d1,0.490234375,0.43359375,0.5703125
+independent,0.44,discover_uniform_d1,0.064453125,0.03515625,0.109375
+independent,0.44,persist_d1,0.048828125,0.0234375,0.0859375
+independent,0.44,uniform_d1,0.064453125,0.03515625,0.109375
+independent,0.5,discover_uniform_d1,-0.00390625,-0.01953125,0.01171875
+independent,0.5,persist_d1,0.0,-0.0234375,0.00390625
+independent,0.5,uniform_d1,-0.00390625,-0.01953125,0.01171875
+mixed,0.6,discover_uniform_d1,0.0,0.0,0.0
+mixed,0.6,persist_d1,0.0,0.0,0.0
+mixed,0.6,uniform_d1,0.0,0.0,0.0
+plus,0.6,discover_uniform_d1,0.0,0.0,0.0
+plus,0.6,persist_d1,0.0,0.0,0.0
+plus,0.6,uniform_d1,0.0,0.0,0.0

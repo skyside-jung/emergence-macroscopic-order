@@ -1,0 +1,14 @@
+file,identical
+summary/coding.csv,True
+summary/coding_gains.csv,True
+summary/crossing_frequencies.csv,False
+summary/exact.csv,True
+summary/holm.csv,False
+summary/representation.csv,False
+summary/size_exponent.csv,False
+summary/size_exponent_repetitions.csv,False
+summary/size_transfer.csv,True
+summary/spatial.csv,False
+summary/timing.csv,False
+summary/timing_bootstrap.csv,False
+summary/transfer.csv,True
