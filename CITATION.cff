@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the following metadata."
+title: "Emergence of Macroscopic Order through Microscopic Interactions: An Information-Theoretic and Computational Investigation"
+authors:
+  - family-names: Jung
+    given-names: Namsu
+    affiliation: Kongju National University
+type: software
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/skyside-jung/emergence-macroscopic-order"
+keywords:
+  - Emergence
+  - Ising model
+  - Statistical mechanics
+  - Information theory
+  - Total correlation
+  - Macroscopic order
