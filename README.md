@@ -49,8 +49,22 @@ Prepared for submission to Physica A: Statistical Mechanics and its Applications
 
 ## Data Availability
 
-Full experimental datasets will be archived separately in Zenodo. The dataset DOI will be provided upon deposition.
+The full experimental datasets and verification
+records are publicly available in Zenodo
+(Version 1.0.0).
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24812213.svg)](https://doi.org/10.5281/zenodo.24812213)
+
+https://doi.org/10.5281/zenodo.24812213
 
 ## Repository Status
 
-Research materials are currently being prepared for public release.
+The associated research dataset has been
+published in Zenodo. This repository contains
+the simulation source code, analysis scripts,
+experimental protocol, and reproducibility
+materials.
+
+The associated manuscript is prepared for
+submission to Physica A: Statistical Mechanics
+and its Applications.
