@@ -69,12 +69,15 @@ Prepared for submission to Physica A: Statistical Mechanics and its Applications
 
 ## Data Availability
 
-The full experimental datasets and verification
-records are publicly available in Zenodo
-(Version 1.0.0).
+The original simulation datasets, retrospective P1–P4
+analysis materials, and verification records are publicly
+available in Zenodo (Version 1.1.0).
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24812213.svg)](https://doi.org/10.5281/zenodo.24812213)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24890902.svg)](https://doi.org/10.5281/zenodo.24890902)
 
+https://doi.org/10.5281/zenodo.24890902
+
+The original Version 1.0.0 remains preserved:
 https://doi.org/10.5281/zenodo.24812213
 
 ## Repository Status
