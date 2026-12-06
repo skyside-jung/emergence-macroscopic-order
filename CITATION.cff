@@ -6,7 +6,7 @@ authors:
     given-names: Namsu
     affiliation: Kongju National University
 type: software
-version: 1.0.0
+version: 1.1.0
 license: MIT
 repository-code: "https://github.com/skyside-jung/emergence-macroscopic-order"
 keywords:
