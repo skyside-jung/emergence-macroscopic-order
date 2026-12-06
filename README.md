@@ -31,9 +31,29 @@ Kongju National University, Republic of Korea
 | V4 Transfer | Transfer across coupling conditions |
 | V4 Size Transfer | Transfer across system sizes |
 
+
+## Version 1.1.0
+
+Retrospective spatiotemporal analysis extension.
+
+### What's New
+- P1–P4 analysis scripts and derived datasets
+- Spatial information and physical correlation comparison
+- Geometric cluster wrapping analysis
+- Physical covariance-spectrum reference
+- Observer-dependent representation recovery
+- Additional figures and reproducibility instructions
+- SHA-256 integrity manifest
+
+### Preserved Materials
+All original V1–V5 simulation programs, experimental protocols, results, and verification records remain unchanged.
+
+No additional Monte Carlo simulations were performed.
+
+
 ## Reproducibility
 
-The research materials will include simulation programs, experimental protocols, configuration files, analysis scripts, integrity manifests, and decoding verification records.
+The research materials include simulation programs, experimental protocols, configuration files, analysis scripts, integrity manifests, and decoding verification records.
 
 ## Related Publication
 
