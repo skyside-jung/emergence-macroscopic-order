@@ -1,0 +1,10 @@
+{
+  "cells": 85,
+  "snapshots": 400000,
+  "max_G1_error": 2.5828679406370014e-07,
+  "max_m_error": 9.020562075079397e-17,
+  "sum_unique_seeds_within_cells": 10880,
+  "cell_times": 3125,
+  "distance_rows": 75820,
+  "bootstraps": 300
+}

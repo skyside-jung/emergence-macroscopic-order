@@ -1,0 +1,37 @@
+m2 max error 2.764271034294552e-08 trace max error 7.087209219491797e-08
+CV pooled
+holdout   family               model fold     n  logloss    brier      auc
+      L logistic               M0_m2  ALL 16320 0.068336 0.021281 0.997142
+      L logistic         M1_spectrum  ALL 16320 0.062505 0.019497 0.997625
+      L logistic  M2_plus_spatial_C2  ALL 16320 0.057638 0.017680 0.997971
+      L logistic M3_plus_information  ALL 16320 0.058659 0.017922 0.997893
+      L logistic              M4_all  ALL 16320 0.059214 0.017989 0.997866
+      L boosting               M0_m2  ALL 16320 0.069194 0.020991 0.997045
+      L boosting         M1_spectrum  ALL 16320 0.064354 0.019179 0.997428
+      L boosting  M2_plus_spatial_C2  ALL 16320 0.062120 0.018462 0.997680
+      L boosting M3_plus_information  ALL 16320 0.065215 0.019513 0.997486
+      L boosting              M4_all  ALL 16320 0.062615 0.018652 0.997650
+      K logistic               M0_m2  ALL 16320 0.076671 0.024159 0.996355
+      K logistic         M1_spectrum  ALL 16320 0.065249 0.020367 0.997409
+      K logistic  M2_plus_spatial_C2  ALL 16320 0.059717 0.018564 0.997829
+      K logistic M3_plus_information  ALL 16320 0.058820 0.018198 0.997888
+      K logistic              M4_all  ALL 16320 0.059685 0.018606 0.997862
+      K boosting               M0_m2  ALL 16320 0.084551 0.026183 0.995745
+      K boosting         M1_spectrum  ALL 16320 0.068946 0.020670 0.997182
+      K boosting  M2_plus_spatial_C2  ALL 16320 0.070111 0.021075 0.997185
+      K boosting M3_plus_information  ALL 16320 0.071496 0.021485 0.997091
+      K boosting              M4_all  ALL 16320 0.071753 0.021521 0.997148
+crossings E<M2, =, > 13 45 38
+E interval within any of two half crossing range 80
+RANGES at E             m2  gap_relative  RI_over_L  P_any_wrap     abs_m  E_over_M2  E_over_O
+0.00  0.073030      0.057457   0.086933    0.976562  0.214225   0.500000  0.107345
+0.25  0.106462      0.391904   0.109843    1.000000  0.268969   1.000000  0.250000
+0.50  0.123947      0.490857   0.124131    1.000000  0.282566   1.000000  0.262555
+0.75  0.132225      0.571905   0.138631    1.000000  0.297915   1.246039  0.326531
+1.00  0.160080      0.762783   0.170573    1.000000  0.327423   1.666667  0.500000
+paired alignment [(64, 0.5340073529411765), (128, 0.5696691176470589), (256, 0.5983455882352942)] 256>64 0.8759191176470589
+alignment near thresholds by budget             mean  size
+budget                
+64      0.579384   844
+128     0.787915   844
+256     0.914692   844
